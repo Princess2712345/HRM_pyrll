@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_section_card"
+    android:elevation="1dp"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tv_punch_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/label_dark"
+        android:textSize="12sp"
+        tools:text="June 10, 2026" />
+
+    <TextView
+        android:id="@+id/tv_time_in"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:fontFamily="@font/poppins"
+        android:textColor="@color/text_muted"
+        android:textSize="11sp"
+        tools:text="Time In: June 10, 2026 · 8:30 AM" />
+
+    <TextView
+        android:id="@+id/tv_time_out"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/poppins"
+        android:textColor="@color/text_muted"
+        android:textSize="11sp"
+        tools:text="Time Out: June 10, 2026 · 5:00 PM" />
+
+    <TextView
+        android:id="@+id/tv_punch_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/poppins"
+        android:textSize="10sp"
+        tools:text="Late: 30 min" />
+
+</LinearLayout>

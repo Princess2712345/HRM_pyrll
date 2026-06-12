@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="@color/btn_login_start"
+        android:pathData="M11.8,10.9c-2.27,-0.59 -3,-1.2 -3,-2.15 0,-1.09 1.01,-1.85 2.7,-1.85 1.78,0 2.44,0.85 2.5,2.1h2.21c-0.07,-1.72 -1.12,-3.3 -3.21,-3.81V3h-3v2.16C9.51,5.87 8.08,7.22 8.08,9.71c0,2.64 2.16,4.03 5.32,4.78 2.71,0.66 3.48,1.46 3.48,2.56 0,0.82 -0.66,1.95 -2.88,1.95 -2.28,0 -3.15,-1.05 -3.2,-2.35H5.04c0.05,2.11 1.59,3.59 4.16,4.08V21h3v-2.07c2.52,-0.48 4.04,-1.96 4.04,-4.15 0,-2.84 -2.36,-3.75 -5.4,-4.08z" />
+</vector>
